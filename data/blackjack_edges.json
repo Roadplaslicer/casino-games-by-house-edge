@@ -1,0 +1,242 @@
+[
+  {
+    "rules": {
+      "decks": 1,
+      "hitSoft17": false,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.5
+    },
+    "house_edge": -0.0018391848524992645
+  },
+  {
+    "rules": {
+      "decks": 1,
+      "hitSoft17": true,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.5
+    },
+    "house_edge": 0.00007198736046857591
+  },
+  {
+    "rules": {
+      "decks": 1,
+      "hitSoft17": true,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.2
+    },
+    "house_edge": 0.014019720299798153
+  },
+  {
+    "rules": {
+      "decks": 2,
+      "hitSoft17": false,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.5
+    },
+    "house_edge": 0.0017779936396994465
+  },
+  {
+    "rules": {
+      "decks": 2,
+      "hitSoft17": true,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.5
+    },
+    "house_edge": 0.0037956320696375407
+  },
+  {
+    "rules": {
+      "decks": 6,
+      "hitSoft17": false,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.5
+    },
+    "house_edge": 0.00402567267195106
+  },
+  {
+    "rules": {
+      "decks": 6,
+      "hitSoft17": true,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.5
+    },
+    "house_edge": 0.0061509294711936825
+  },
+  {
+    "rules": {
+      "decks": 6,
+      "hitSoft17": false,
+      "doubleAfterSplit": false,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.5
+    },
+    "house_edge": 0.00544367441190609
+  },
+  {
+    "rules": {
+      "decks": 6,
+      "hitSoft17": true,
+      "doubleAfterSplit": false,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.5
+    },
+    "house_edge": 0.0075965313415400654
+  },
+  {
+    "rules": {
+      "decks": 6,
+      "hitSoft17": false,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": true,
+      "blackjackPays": 1.5
+    },
+    "house_edge": 0.003299650684171958
+  },
+  {
+    "rules": {
+      "decks": 6,
+      "hitSoft17": true,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": true,
+      "blackjackPays": 1.5
+    },
+    "house_edge": 0.005269047108603467
+  },
+  {
+    "rules": {
+      "decks": 6,
+      "hitSoft17": false,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.2
+    },
+    "house_edge": 0.01762256898677028
+  },
+  {
+    "rules": {
+      "decks": 6,
+      "hitSoft17": true,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.2
+    },
+    "house_edge": 0.01974782578601284
+  },
+  {
+    "rules": {
+      "decks": 6,
+      "hitSoft17": false,
+      "doubleAfterSplit": true,
+      "doubleOn": "10-11",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.5
+    },
+    "house_edge": 0.00594642653481023
+  },
+  {
+    "rules": {
+      "decks": 8,
+      "hitSoft17": false,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.5
+    },
+    "house_edge": 0.00430349095355044
+  },
+  {
+    "rules": {
+      "decks": 8,
+      "hitSoft17": true,
+      "doubleAfterSplit": true,
+      "doubleOn": "any",
+      "maxSplitHands": 4,
+      "resplitAces": false,
+      "hitSplitAces": false,
+      "alwaysResplit": false,
+      "lateSurrender": false,
+      "blackjackPays": 1.5
+    },
+    "house_edge": 0.00644325543645697
+  }
+]

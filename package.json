@@ -1,0 +1,7 @@
+{
+  "name": "casino-games-by-house-edge",
+  "private": true,
+  "type": "module",
+  "description": "Node is only needed for scripts/blackjack_edges.mjs",
+  "license": "MIT"
+}
